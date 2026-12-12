@@ -11,7 +11,7 @@ pipeline{
     stages{
         stage('checkout'){
             steps{
-                git''
+                git'https://github.com/Sandeep939272/spring-boot-cicd'
 
             }
         }
