@@ -4,7 +4,7 @@ pipeline{
         jdk 'jdk17'
         maven 'maven3'
     }
-    envirnoment{
+    environment{
         IMAGE_NAME='springboot-demo'
         CONTAINER_NAME='springboot-demo'
     }
